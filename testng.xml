@@ -1,0 +1,9 @@
+
+<suite name="PlaywriteSuite">
+    <test name="BasicTests">
+        <classes>
+            <class name="Tests.FirstTest"/>
+        </classes>
+    </test>
+</suite>
+

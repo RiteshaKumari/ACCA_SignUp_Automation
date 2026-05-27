@@ -1,0 +1,13 @@
+<extentreports>
+    <configuration>
+        <theme>dark</theme>
+        <reportName>Automation Execution</reportName>
+        <documentTitle>Test Results</documentTitle>
+        <css>
+           .detail-head{
+            display: flex;
+            flex-direction: row;
+            }
+        </css>
+    </configuration>
+</extentreports>
